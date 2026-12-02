@@ -83,4 +83,4 @@ After successful delivery completion, the system updates route counters, records
 
 My reflection
 The prototype exposed a gap between defining a feature and defining the complete user journey. My original PRD focused on the one-tap action, but the prototype made me consider the operational experience immediately before and after that action
-- **My prototype, as a link or a screenshot (publish or share from your tool; in Lovable that is Share → Share Preview, in Bolt Publish → Web. No share URL? Screenshot the working flow):** https://lovable.dev/preview/NUkNEZjA3Bb7q9XZ8RnOJXRGIWxqGj3X
+- **My prototype, as a link or a screenshot (publish or share from your tool; in Lovable that is Share → Share Preview, in Bolt Publish → Web. No share URL? Screenshot the working flow):** https://github.com/happyikeacustomer/pm-final-project/blob/main/04-roadmap/RouteLogic%20Velocity%20App%20Screens.png
